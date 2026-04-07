@@ -1,0 +1,38 @@
+document.getElementById("form").addEventListener("submit", function(e){
+    e.preventDefault();
+
+    let name = document.getElementById("name");
+    let age = document.getElementById("age");
+    let email = document.getElementById("email");
+
+    let valid = true;
+
+    clearErrors();
+
+    if(name.value.trim() === ""){
+        showError(name, "Name required");
+        valid = false;
+    }
+
+    if(age.value <= 0){
+        showError(age, "Invalid age");
+        valid = false;
+    }
+
+    if(!email.value.includes("@")){
+        showError(email, "Invalid email");
+        valid = false;
+    }
+
+    if(valid){
+        alert("🎉 Account Created Successfully!");
+    }
+});
+
+function showError(input, message){
+    input.nextElementSibling.nextElementSibling.innerText = message;
+}
+
+function clearErrors(){
+    document.querySelectorAll(".error").forEach(e => e.innerText = "");
+}

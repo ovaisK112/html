@@ -1,50 +1,75 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Modern Signup</title>
+
+<link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <form action="" method="post">
-        <p>
-            <label>Enter your name: </label>
-            <input type="text">
-        </p>
-        <p>
-            <label>Enter your age</label>
-            <input type="number">
-        </p>
-        <p>
-            <label>Enter your date of birth</label>
-            <input type="date">
-        </p>
-        <p>
-            Enter your gender:
-            <input type="radio" value="Male" name="gender">
-            <label>Male</label>
-            <input type="radio" value="Female" name="gender">
-            <label>Female</label>
-        </p>
-        <p>
-            Enter your subjects:
-            <input type="checkbox" name="subjects" id="" value="english">
-            <label>English</label>
-            <input type="checkbox" name="subjects" id="" value="urdu">
-            <label>Urdu</label>
-            <input type="checkbox" name="subjects" id="" value="hindi">
-            <label>Hindi</label>
-        </p>
-        <p>
-            <input type="submit" value="Sign UP">
-        </p>
-        <input type="color" name="" id="">
-        <input type="email" name="" id="">
-        <input type="time" name="" id="">
-        <input type="image" src="" alt="">
-    </form>
-</body>
 
+<div class="main-container">
+
+    <!-- LEFT SIDE IMAGE -->
+    <div class="image-section">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" alt="signup image">
+        <div class="overlay">
+            <h1>Welcome Back!</h1>
+            <p>Create your account and start your journey</p>
+        </div>
+    </div>
+
+    <!-- RIGHT SIDE FORM -->
+    <div class="form-section">
+        <h2>Sign Up</h2>
+
+        <form id="form">
+
+            <div class="input-box">
+                <input type="text" id="name" required>
+                <label>Name</label>
+                <span class="error"></span>
+            </div>
+
+            <div class="input-box">
+                <input type="number" id="age" required>
+                <label>Age</label>
+                <span class="error"></span>
+            </div>
+
+            <div class="input-box">
+                <input type="date" id="dob">
+            </div>
+
+            <div class="gender">
+                <p>Gender</p>
+                <label><input type="radio" name="gender"> Male</label>
+                <label><input type="radio" name="gender"> Female</label>
+            </div>
+
+            <div class="subjects">
+                <p>Subjects</p>
+                <label><input type="checkbox"> English</label>
+                <label><input type="checkbox"> Hindi</label>
+                <label><input type="checkbox"> Urdu</label>
+            </div>
+
+            <div class="input-box">
+                <input type="email" id="email" required>
+                <label>Email</label>
+                <span class="error"></span>
+            </div>
+
+            <button type="submit">Create Account</button>
+
+        </form>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
 </html>
